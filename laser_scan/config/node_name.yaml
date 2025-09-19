@@ -1,0 +1,8 @@
+laser_name: "/cloud_registered_body"
+Odometry: "/Odometry"
+submap_capacity: 50
+distance_thre: 10.0
+save_pcd_enable: true
+pcd_save_path: "/home/gk/线段vf2/line_small_ws/src/laser_scan/pcd"
+node_id : 1
+imu_name: "/livox/imu"
